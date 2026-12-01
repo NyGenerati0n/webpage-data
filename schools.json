@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T02:03:10.508Z",
-  "syncedAt": "2026-11-30T02:03:02.548Z",
+  "generatedAt": "2026-12-01T02:03:13.248Z",
+  "syncedAt": "2026-12-01T02:03:02.969Z",
   "schools": [
     {
       "id": 2025,
@@ -2203,25 +2203,6 @@
         {
           "name": "NG Internationella Engelska Skolan (IES) STAFFANSTORP",
           "coach": "Felipe Arffman"
-        }
-      ]
-    },
-    {
-      "id": 10460,
-      "name": "JENSEN Grundskola VÄSTERÅS",
-      "type": "Övre grundskola (7-9)",
-      "adress": {
-        "street": "Gustavsborgsgatan 9",
-        "city": "Västerås",
-        "postalCode": 72218,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG JENSEN Grundskola VÄSTERÅS",
-          "coach": "Sara Widell"
         }
       ]
     },
@@ -61857,6 +61838,20 @@
         "street": "Sommarvägen 1",
         "city": "Lessebo",
         "postalCode": 36532,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 10460,
+      "name": "JENSEN Grundskola VÄSTERÅS",
+      "type": "Övre grundskola (7-9)",
+      "adress": {
+        "street": "Gustavsborgsgatan 9",
+        "city": "Västerås",
+        "postalCode": 72218,
         "country": "Sverige",
         "countryCode": "SE"
       },
