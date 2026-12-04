@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T02:03:11.012Z",
-  "syncedAt": "2026-12-03T02:03:02.691Z",
+  "generatedAt": "2026-12-04T02:03:10.269Z",
+  "syncedAt": "2026-12-04T02:03:02.857Z",
   "schools": [
     {
       "id": 2025,
@@ -1675,25 +1675,6 @@
       ]
     },
     {
-      "id": 7440,
-      "name": "Kunskapsskolan UPPSALA",
-      "type": "Övre grundskola (7-9)",
-      "adress": {
-        "street": "Dag Hammarskjölds väg 31",
-        "city": "UPPSALA",
-        "postalCode": 75237,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Kunskapsskolan UPPSALA",
-          "coach": "Sara Widell"
-        }
-      ]
-    },
-    {
       "id": 7754,
       "name": "Realgymnasiet UPPSALA",
       "type": "Gymnasium",
@@ -1766,25 +1747,6 @@
         {
           "name": "NG Vittra Gerdsken ALINGSÅS",
           "coach": "Hanna Johansson"
-        }
-      ]
-    },
-    {
-      "id": 8654,
-      "name": "Kunskapsskolan ÖREBRO",
-      "type": "Övre grundskola (7-9)",
-      "adress": {
-        "street": "Åstadalsvägen 4",
-        "city": "ÖREBRO",
-        "postalCode": 70221,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Kunskapsskolan ÖREBRO",
-          "coach": "Sara Widell"
         }
       ]
     },
@@ -25642,7 +25604,7 @@
     },
     {
       "id": 3289,
-      "name": "Kungsholmens Gymnasium/Stockholms Musikgymnasium",
+      "name": "Kungsholmens Gymnasium/Stockholms Musikgymnasium STOCKHOLM",
       "type": "Gymnasium",
       "adress": {
         "street": "Hantverkargatan 67",
@@ -49175,6 +49137,20 @@
       "groups": []
     },
     {
+      "id": 7440,
+      "name": "Kunskapsskolan UPPSALA",
+      "type": "Övre grundskola (7-9)",
+      "adress": {
+        "street": "Dag Hammarskjölds väg 31",
+        "city": "UPPSALA",
+        "postalCode": 75237,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
       "id": 7441,
       "name": "Kvarnbackaskolan",
       "type": "Övre grundskola (7-9)",
@@ -55398,6 +55374,20 @@
         "street": "Vedbovägen 1",
         "city": "VÄSTERÅS",
         "postalCode": 72182,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 8654,
+      "name": "Kunskapsskolan ÖREBRO",
+      "type": "Övre grundskola (7-9)",
+      "adress": {
+        "street": "Åstadalsvägen 4",
+        "city": "ÖREBRO",
+        "postalCode": 70221,
         "country": "Sverige",
         "countryCode": "SE"
       },
