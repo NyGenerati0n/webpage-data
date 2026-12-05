@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T02:03:10.269Z",
-  "syncedAt": "2026-12-04T02:03:02.857Z",
+  "generatedAt": "2026-12-05T02:03:18.265Z",
+  "syncedAt": "2026-12-05T02:03:03.870Z",
   "schools": [
     {
       "id": 2025,
@@ -1727,25 +1727,6 @@
       "groups": [
         {
           "name": "NG Internationella Engelska skolan HUSKVARNA",
-          "coach": "Hanna Johansson"
-        }
-      ]
-    },
-    {
-      "id": 8331,
-      "name": "Vittra Gerdsken ALINGSÅS",
-      "type": "Grundskola (F-9)",
-      "adress": {
-        "street": "Lärkvägen 10",
-        "city": "ALINGSÅS",
-        "postalCode": 44140,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Vittra Gerdsken ALINGSÅS",
           "coach": "Hanna Johansson"
         }
       ]
@@ -55164,6 +55145,20 @@
         "street": "Gärdesvägen  4",
         "city": "ALVESTA",
         "postalCode": 34231,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 8331,
+      "name": "Vittra Gerdsken ALINGSÅS",
+      "type": "Grundskola (F-9)",
+      "adress": {
+        "street": "Lärkvägen 10",
+        "city": "ALINGSÅS",
+        "postalCode": 44140,
         "country": "Sverige",
         "countryCode": "SE"
       },
