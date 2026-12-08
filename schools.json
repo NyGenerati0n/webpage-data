@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T02:03:10.441Z",
-  "syncedAt": "2026-12-07T02:03:02.559Z",
+  "generatedAt": "2026-12-08T02:03:22.270Z",
+  "syncedAt": "2026-12-08T02:03:05.370Z",
   "schools": [
     {
       "id": 2025,
@@ -340,25 +340,6 @@
       "groups": [
         {
           "name": "NG S:t Iliansskolan ENKÖPING",
-          "coach": "Sara Widell"
-        }
-      ]
-    },
-    {
-      "id": 2800,
-      "name": "Katarinaskolan UPPSALA",
-      "type": "Övre grundskola (7-9)",
-      "adress": {
-        "street": "Nedre Slottsgatan 8",
-        "city": "UPPSALA",
-        "postalCode": 75142,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Katarinaskolan UPPSALA",
           "coach": "Sara Widell"
         }
       ]
@@ -17961,6 +17942,20 @@
         "street": "Stråkvägen 11",
         "city": "SOLNA",
         "postalCode": 16935,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 2800,
+      "name": "Katarinaskolan UPPSALA",
+      "type": "Övre grundskola (7-9)",
+      "adress": {
+        "street": "Nedre Slottsgatan 8",
+        "city": "UPPSALA",
+        "postalCode": 75142,
         "country": "Sverige",
         "countryCode": "SE"
       },
