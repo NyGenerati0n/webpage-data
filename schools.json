@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T02:03:12.109Z",
-  "syncedAt": "2026-12-09T02:03:03.079Z",
+  "generatedAt": "2026-12-10T02:03:13.103Z",
+  "syncedAt": "2026-12-10T02:03:04.200Z",
   "schools": [
     {
       "id": 2025,
@@ -928,7 +928,7 @@
       "isActive": true,
       "groups": [
         {
-          "name": "Facklan Brinellgymnasiet NÄSSJÖ",
+          "name": "NG Brinellgymnasiet NÄSSJÖ",
           "coach": "Hanna Johansson"
         }
       ]
@@ -1005,25 +1005,6 @@
       "groups": [
         {
           "name": "Kristna på Katte (KPK) UPPSALA",
-          "coach": "Sara Widell"
-        }
-      ]
-    },
-    {
-      "id": 1801,
-      "name": "Ansgargymnasiet UPPSALA",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Axel Johanssons gata  3",
-        "city": "UPPSALA",
-        "postalCode": 75450,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Ansgargymnasiet UPPSALA",
           "coach": "Sara Widell"
         }
       ]
@@ -26286,6 +26267,20 @@
         "street": "Skolgatan  55",
         "city": "UPPSALA",
         "postalCode": 75332,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 1801,
+      "name": "Ansgargymnasiet UPPSALA",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Axel Johanssons gata  3",
+        "city": "UPPSALA",
+        "postalCode": 75450,
         "country": "Sverige",
         "countryCode": "SE"
       },
