@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T02:03:13.371Z",
-  "syncedAt": "2026-12-11T02:03:03.815Z",
+  "generatedAt": "2026-12-12T02:03:11.370Z",
+  "syncedAt": "2026-12-12T02:03:02.710Z",
   "schools": [
     {
       "id": 2025,
@@ -530,25 +530,6 @@
       "groups": [
         {
           "name": "NG Celsiusskolan UPPSALA",
-          "coach": "Sara Widell"
-        }
-      ]
-    },
-    {
-      "id": 1608,
-      "name": "Arlandagymnasiet MÄRSTA",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Vikingavägen  2",
-        "city": "MÄRSTA",
-        "postalCode": 19585,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Arlandagymnasiet MÄRSTA",
           "coach": "Sara Widell"
         }
       ]
@@ -2051,25 +2032,6 @@
         {
           "name": "NG Amerikanska Gymnasiet – Campus Frescati Hage STOCKHOLM",
           "coach": "Sara Widell"
-        }
-      ]
-    },
-    {
-      "id": 10188,
-      "name": "Kunskapsgymnasiet NORRKÖPING",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Holmentorget 10",
-        "city": "Norrköping",
-        "postalCode": 60232,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Kunskapsgymnasiet NORRKÖPING",
-          "coach": "Joel Hardeberg"
         }
       ]
     },
@@ -21731,6 +21693,20 @@
         "street": "Skolgatan 3-5",
         "city": "MÄRSTA",
         "postalCode": 19534,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 1608,
+      "name": "Arlandagymnasiet MÄRSTA",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Vikingavägen  2",
+        "city": "MÄRSTA",
+        "postalCode": 19585,
         "country": "Sverige",
         "countryCode": "SE"
       },
@@ -61673,6 +61649,20 @@
         "street": "Tullhusgatan 13",
         "city": "Norrköping",
         "postalCode": 60228,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 10188,
+      "name": "Kunskapsgymnasiet NORRKÖPING",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Holmentorget 10",
+        "city": "Norrköping",
+        "postalCode": 60232,
         "country": "Sverige",
         "countryCode": "SE"
       },
