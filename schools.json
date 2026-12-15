@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T02:03:09.250Z",
-  "syncedAt": "2026-12-14T02:03:02.461Z",
+  "generatedAt": "2026-12-15T02:03:12.790Z",
+  "syncedAt": "2026-12-15T02:03:03.746Z",
   "schools": [
     {
       "id": 2025,
@@ -113,44 +113,6 @@
         {
           "name": "NG Bäckadal JÖNKÖPING",
           "coach": "Hanna Johansson"
-        }
-      ]
-    },
-    {
-      "id": 2083,
-      "name": "Tannbergsskolan LYCKSELE",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Tannbergsvägen 9",
-        "city": "LYCKSELE",
-        "postalCode": 92181,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Tannbergsskolan LYCKSELE",
-          "coach": "Joel Hardeberg"
-        }
-      ]
-    },
-    {
-      "id": 2104,
-      "name": "Fryshuset Gymnasium STOCKHOLM",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Mårtensdalsgatan  2-8",
-        "city": "STOCKHOLM",
-        "postalCode": 12006,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Fryshuset Gymnasium STOCKHOLM",
-          "coach": "Sara Widell"
         }
       ]
     },
@@ -322,25 +284,6 @@
         {
           "name": "NG Minervagymnasium UMEÅ",
           "coach": "Joel Hardeberg"
-        }
-      ]
-    },
-    {
-      "id": 7805,
-      "name": "S:t Iliansskolan ENKÖPING",
-      "type": "Övre grundskola (7-9)",
-      "adress": {
-        "street": "BOX 194",
-        "city": "ENKÖPING",
-        "postalCode": 74523,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG S:t Iliansskolan ENKÖPING",
-          "coach": "Sara Widell"
         }
       ]
     },
@@ -877,25 +820,6 @@
       ]
     },
     {
-      "id": 3243,
-      "name": "JENSEN Gymnasium Gamla stan STOCKHOLM",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Katarina Bangata 79",
-        "city": "STOCKHOLM",
-        "postalCode": 11642,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG JENSEN Gymnasium Gamla stan STOCKHOLM",
-          "coach": "Sara Widell"
-        }
-      ]
-    },
-    {
       "id": 1749,
       "name": "Brinellgymnasiet NÄSSJÖ",
       "type": "Gymnasium",
@@ -1403,7 +1327,7 @@
       "isActive": true,
       "groups": [
         {
-          "name": "NG Jämtlands Gymnasium Wargentin ÖSTERSUND",
+          "name": "NG bibelgrupp ✝️ Wargen Jämtlands Gymnasium Wargentin ÖSTERSUND",
           "coach": "Andreas Häger"
         }
       ]
@@ -1542,44 +1466,6 @@
       ]
     },
     {
-      "id": 6226,
-      "name": "Björknäsgymnasiet BODEN",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Idrottsgatan 4",
-        "city": "BODEN",
-        "postalCode": 96164,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Björknäsgymnasiet BODEN",
-          "coach": "Joel Hardeberg"
-        }
-      ]
-    },
-    {
-      "id": 6417,
-      "name": "Jävre skola JÄVRE",
-      "type": "Lägre grundskola (F-6)",
-      "adress": {
-        "street": "Skolbackevägen 25",
-        "city": "JÄVREBYN",
-        "postalCode": 94494,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Jävre skola JÄVRE",
-          "coach": "Joel Hardeberg"
-        }
-      ]
-    },
-    {
       "id": 6609,
       "name": "Rymdgymnasiet KIRUNA",
       "type": "Gymnasium",
@@ -1613,25 +1499,6 @@
       "groups": [
         {
           "name": "NG Gumaeliusskolan åk. 7-9 ÖREBRO",
-          "coach": "Sara Widell"
-        }
-      ]
-    },
-    {
-      "id": 7754,
-      "name": "Realgymnasiet UPPSALA",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Kungsängsgatan 12",
-        "city": "UPPSALA",
-        "postalCode": 75322,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Realgymnasiet UPPSALA",
           "coach": "Sara Widell"
         }
       ]
@@ -1728,25 +1595,6 @@
         {
           "name": "NG Stureskolan BODEN",
           "coach": "Joel Hardeberg"
-        }
-      ]
-    },
-    {
-      "id": 8875,
-      "name": "Internationella Engelska Skolan HUDDINGE",
-      "type": "Övre grundskola (7-9)",
-      "adress": {
-        "street": "Regulatorvägen 11",
-        "city": "HUDDINGE",
-        "postalCode": 14149,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Internationella Engelska Skolan HUDDINGE",
-          "coach": "Sara Widell"
         }
       ]
     },
@@ -2618,6 +2466,20 @@
       "groups": []
     },
     {
+      "id": 2083,
+      "name": "Tannbergsskolan LYCKSELE",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Tannbergsvägen 9",
+        "city": "LYCKSELE",
+        "postalCode": 92181,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
       "id": 2085,
       "name": "Anderstorpsskolan",
       "type": "Gymnasium",
@@ -2709,6 +2571,20 @@
         "street": "Griffelvägen 15",
         "city": "NACKA",
         "postalCode": 13140,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 2104,
+      "name": "Fryshuset Gymnasium STOCKHOLM",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Mårtensdalsgatan  2-8",
+        "city": "STOCKHOLM",
+        "postalCode": 12006,
         "country": "Sverige",
         "countryCode": "SE"
       },
@@ -2871,7 +2747,7 @@
     },
     {
       "id": 2142,
-      "name": "Norrstrandsskolan åk. 4-9",
+      "name": "Norrstrandsskolan åk. 4-9 KARLSTAD",
       "type": "Övre grundskola (7-9)",
       "adress": {
         "street": "Norra Allén  33",
@@ -14238,6 +14114,20 @@
       "groups": []
     },
     {
+      "id": 7805,
+      "name": "S:t Iliansskolan ENKÖPING",
+      "type": "Övre grundskola (7-9)",
+      "adress": {
+        "street": "BOX 194",
+        "city": "ENKÖPING",
+        "postalCode": 74523,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
       "id": 7807,
       "name": "S:ta Gertruds skola",
       "type": "Övre grundskola (7-9)",
@@ -24962,6 +24852,20 @@
       "groups": []
     },
     {
+      "id": 3243,
+      "name": "JENSEN Gymnasium Gamla stan STOCKHOLM",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Katarina Bangata 79",
+        "city": "STOCKHOLM",
+        "postalCode": 11642,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
       "id": 3245,
       "name": "JENSEN Gymnasium Internationella",
       "type": "Gymnasium",
@@ -27133,7 +27037,7 @@
     },
     {
       "id": 2304,
-      "name": "Tullingegymnasiet",
+      "name": "Tullingegymnasiet NORSBORG",
       "type": "Gymnasium",
       "adress": {
         "street": "Alfred Nobels allé 206",
@@ -40796,6 +40700,20 @@
       "groups": []
     },
     {
+      "id": 6226,
+      "name": "Björknäsgymnasiet BODEN",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Idrottsgatan 4",
+        "city": "BODEN",
+        "postalCode": 96164,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
       "id": 6227,
       "name": "Björnaskolan",
       "type": "Lägre grundskola (F-6)",
@@ -41937,6 +41855,20 @@
         "street": "Skolvägen 10",
         "city": "BISPGÅRDEN",
         "postalCode": 84073,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 6417,
+      "name": "Jävre skola JÄVRE",
+      "type": "Lägre grundskola (F-6)",
+      "adress": {
+        "street": "Skolbackevägen 25",
+        "city": "JÄVREBYN",
+        "postalCode": 94494,
         "country": "Sverige",
         "countryCode": "SE"
       },
@@ -51016,6 +50948,20 @@
       "groups": []
     },
     {
+      "id": 7754,
+      "name": "Realgymnasiet UPPSALA",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Kungsängsgatan 12",
+        "city": "UPPSALA",
+        "postalCode": 75322,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
       "id": 7760,
       "name": "Resursskolan",
       "type": "Övre grundskola (7-9)",
@@ -56581,6 +56527,20 @@
         "street": "Lindblomsvägen 21",
         "city": "HÖNÖ",
         "postalCode": 47542,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 8875,
+      "name": "Internationella Engelska Skolan HUDDINGE",
+      "type": "Övre grundskola (7-9)",
+      "adress": {
+        "street": "Regulatorvägen 11",
+        "city": "HUDDINGE",
+        "postalCode": 14149,
         "country": "Sverige",
         "countryCode": "SE"
       },
