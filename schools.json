@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T02:03:12.790Z",
-  "syncedAt": "2026-12-15T02:03:03.746Z",
+  "generatedAt": "2026-12-16T02:03:15.244Z",
+  "syncedAt": "2026-12-16T02:03:04.021Z",
   "schools": [
     {
       "id": 2025,
@@ -664,25 +664,6 @@
         {
           "name": "Shalom Bäckängsgymnasiet BORÅS",
           "coach": "Hanna Johansson"
-        }
-      ]
-    },
-    {
-      "id": 1695,
-      "name": "Falkenbergs Gymnasieskola FALKENBERG",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Nyhems plan 2",
-        "city": "FALKENBERG",
-        "postalCode": 31135,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Falkenbergs Gymnasieskola FALKENBERG",
-          "coach": "Felipe Arffman"
         }
       ]
     },
@@ -21849,6 +21830,20 @@
         "street": "Läroverksgatan  8",
         "city": "EKSJÖ",
         "postalCode": 57580,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 1695,
+      "name": "Falkenbergs Gymnasieskola FALKENBERG",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Nyhems plan 2",
+        "city": "FALKENBERG",
+        "postalCode": 31135,
         "country": "Sverige",
         "countryCode": "SE"
       },
