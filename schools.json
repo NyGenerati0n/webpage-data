@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T02:03:15.244Z",
-  "syncedAt": "2026-12-16T02:03:04.021Z",
+  "generatedAt": "2026-12-17T02:03:10.098Z",
+  "syncedAt": "2026-12-17T02:03:02.764Z",
   "schools": [
     {
       "id": 2025,
@@ -417,25 +417,6 @@
         {
           "name": "NG Parkskolan ÖRNSKÖLDSVIK",
           "coach": "Zackarias Hagström"
-        }
-      ]
-    },
-    {
-      "id": 1552,
-      "name": "Dalängskolan LIDKÖPING",
-      "type": "Övre grundskola (7-9)",
-      "adress": {
-        "street": "Esplanaden 82",
-        "city": "LIDKÖPING",
-        "postalCode": 53153,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Dalängskolan LIDKÖPING",
-          "coach": "Hanna Johansson"
         }
       ]
     },
@@ -1385,25 +1366,6 @@
       "groups": [
         {
           "name": "NG Huneskolan MARKARYD",
-          "coach": "Felipe Arffman"
-        }
-      ]
-    },
-    {
-      "id": 4362,
-      "name": "Lars Kaggskolan KALMAR",
-      "type": "Gymnasium",
-      "adress": {
-        "street": "Lorensbergsgatan 56",
-        "city": "KALMAR",
-        "postalCode": 39128,
-        "country": "Sverige",
-        "countryCode": "SE"
-      },
-      "isActive": true,
-      "groups": [
-        {
-          "name": "NG Lars Kagg KALMAR",
           "coach": "Felipe Arffman"
         }
       ]
@@ -21291,6 +21253,20 @@
       "groups": []
     },
     {
+      "id": 1552,
+      "name": "Dalängskolan LIDKÖPING",
+      "type": "Övre grundskola (7-9)",
+      "adress": {
+        "street": "Esplanaden 82",
+        "city": "LIDKÖPING",
+        "postalCode": 53153,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
       "id": 1554,
       "name": "Midgårdsskolan Umeå",
       "type": "Gymnasium",
@@ -38210,6 +38186,20 @@
         "street": "Herrgårdsgatan",
         "city": "LAMMHULT",
         "postalCode": 36030,
+        "country": "Sverige",
+        "countryCode": "SE"
+      },
+      "isActive": false,
+      "groups": []
+    },
+    {
+      "id": 4362,
+      "name": "Lars Kaggskolan KALMAR",
+      "type": "Gymnasium",
+      "adress": {
+        "street": "Lorensbergsgatan 56",
+        "city": "KALMAR",
+        "postalCode": 39128,
         "country": "Sverige",
         "countryCode": "SE"
       },
