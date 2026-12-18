@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T02:03:10.098Z",
-  "syncedAt": "2026-12-17T02:03:02.764Z",
+  "generatedAt": "2026-12-18T02:03:14.697Z",
+  "syncedAt": "2026-12-18T02:03:03.396Z",
   "schools": [
     {
       "id": 2025,
@@ -1479,7 +1479,7 @@
       "isActive": true,
       "groups": [
         {
-          "name": "NG Internationella Engelska skolan HUSKVARNA",
+          "name": "IES Ny Generation Internationella Engelska skolan HUSKVARNA",
           "coach": "Hanna Johansson"
         }
       ]
